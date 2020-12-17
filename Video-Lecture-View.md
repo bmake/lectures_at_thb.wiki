@@ -1,0 +1,4 @@
+This view is dedicated to the video player and a more detailed overview of the selected video lecture. The openHPI [video player](https://github.com/openHPI/video-player) is best suited for video lectures with separate streams for the lecturer(s) and the slides. Therefore, it is utilized in this project. The viewer can move the slider to resize the videos proportionally (see Figure 1). Furthermore, the video player from openHPI provides a possibility to create a playlist during initialization so that the user does not have to click each time a chapter ends. Additionally, it is also possible to switch between chapters of the video lecture via the list next to the video player.
+
+![eLectures@THB - Video Lecture](https://raw.githubusercontent.com/wiki/bmake/lectures_at_thb/images/VideoLecture.png)
+Figure 1. Video Lecture view of eLectures@THB
