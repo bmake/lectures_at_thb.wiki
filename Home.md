@@ -6,4 +6,6 @@ This wiki gives an overview of the project, its components, and how the system i
 
 Here are the two main views:
 
-[Main View](https://github.com/bmake/lectures_at_thb/wiki/Home-View)
+[Main View](https://github.com/bmake/lectures_at_thb/wiki/Main-View)
+
+[Video Lecture View](https://github.com/bmake/lectures_at_thb/wiki/Video-Lecture-View)
