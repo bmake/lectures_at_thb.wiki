@@ -1,5 +1,3 @@
-# Home
-
 This is the landing page, it is based on two components: the faceted search filters ([VideoLectureFilters.vue](https://github.com/bmake/lectures_at_thb/blob/develop/src/components/VideoLectureFilters.vue)) and the lecture cards ([Lectures.vue](https://github.com/bmake/lectures_at_thb/blob/develop/src/components/Lectures.vue) and [LectureCard.vue](https://github.com/bmake/lectures_at_thb/blob/develop/src/components/LectureCard.vue)). 
 
 ## Faceted search
